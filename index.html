@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pro Zametka</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<header>
+    <h1>📝 Pro Zametka</h1>
+    <button onclick="downloadPDF()">📁 PDF</button>
+    <button onclick="window.print()">🖨 Print</button>
+    <button id="toggleMode">🌙</button>
+</header>
+
+<div class="top-controls">
+    <input type="text" id="searchInput" placeholder="🔍 Qidirish...">
+</div>
+
+<div class="input-section">
+    <textarea id="noteInput" placeholder="Yangi zametka yozing..."></textarea>
+    <input type="number" id="reminderMinutes" placeholder="Necha minutdan keyin eslatma?" min="1">
+    <input type="color" id="colorPicker" value="#f1f1f1">
+    <button id="addNote">Qo'shish</button>
+</div>
+
+<div id="notesContainer" class="notes"></div>
+
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+<!-- Checklist JS -->
+<script src="checklist.js"></script>
+<script src="imageShare.js"></script>
+<script src="lock.js"></script>
+<script src="trash.js"></script>
+<script src="script.js"></script>
+<script src="share.js"></script>
+</body>
+</html>
